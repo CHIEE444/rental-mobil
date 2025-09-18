@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="SewainMobil - Layanan sewa mobil premium dengan driver di Jakarta, Bekasi, Tangerang, Depok, dan Bogor. Armada terawat, harga kompetitif."
+    />
+    <title>SewainMobil - Sewa Mobil Premium (Full Bootstrap)</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Tambahan AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body class="bg-body-tertiary">
+    <header class="shadow-sm" data-aos="fade-down">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+        <div class="container">
+          <a
+            class="navbar-brand fw-bold d-flex align-items-center"
+            href="#"
+            data-aos="fade-right"
+          >
+            <img
+              src="Grey and Black Car Rental Service Logo.png"
+              alt="Rencar Logo"
+              width="50"
+              height="50"
+              class="rounded-circle border border-2 shadow-sm me-2 bg-white p-1"
+            />
+            SewainMobil
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse"
+            id="navbarSupportedContent"
+            data-aos="fade-left"
+          >
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#armada">Pilihan Armada</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#keunggulan">Keunggulan</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#booking">Kontak</a>
+              </li>
+            </ul>
+            <a
+              href="#booking"
+              class="btn btn-primary ms-lg-3"
+              data-aos="zoom-in"
+              >Sewa Sekarang</a
+            >
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="container my-4">
+        <div class="card text-bg-dark border-0" data-aos="zoom-in">
+          <img
+            src="toyota-camry.png"
+            class="card-img"
+            alt="Banner mobil mewah"
+            style="object-fit: cover; height: 400px"
+          />
+          <div
+            class="card-img-overlay d-flex flex-column justify-content-center align-items-center bg-dark bg-opacity-50 p-4"
+          >
+            <h1
+              class="card-title display-4 fw-bold text-center"
+              data-aos="fade-up"
+            >
+              Sewa Mobil Premium Mudah & Cepat
+            </h1>
+            <p
+              class="card-text lead text-center my-3"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              Nikmati perjalanan nyaman dan aman dengan armada terbaik dan
+              driver profesional kami.
+            </p>
+            <a
+              href="#armada"
+              class="btn btn-primary btn-lg"
+              data-aos="zoom-in"
+              data-aos-delay="400"
+              >Lihat Pilihan Mobil</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Armada -->
+      <section id="armada" class="py-5">
+        <div class="container">
+          <div class="text-center mb-5" data-aos="fade-up">
+            <h2 class="fw-bold">Pilihan Armada Kami</h2>
+            <p class="text-secondary">
+              Pilih mobil yang paling sesuai dengan kebutuhan perjalanan Anda.
+            </p>
+          </div>
+
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <div class="col" data-aos="fade-up" data-aos-delay="100">
+              <div class="card h-100 shadow-sm border-0">
+                <img
+                  src="toyota-fortuner.webp"
+                  class="card-img-top"
+                  alt="Toyota Fortuner"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fw-bold">Toyota Fortuner</h5>
+                  <h6 class="card-subtitle mb-2 text-primary fw-semibold">
+                    Rp 1.500.000 / 12 Jam
+                  </h6>
+                  <p class="card-text small text-secondary">
+                    Over time 10%/jam. Harga belum termasuk BBM, parkir, tol,
+                    dan makan driver.
+                  </p>
+                  <ul class="list-group list-group-flush small my-3">
+                    <li class="list-group-item">
+                      <i class="bi bi-people-fill me-2 text-primary"></i>7
+                      Penumpang
+                    </li>
+                    <li class="list-group-item">
+                      <i class="bi bi-gear-wide-connected me-2 text-primary"></i
+                      >Automatic
+                    </li>
+                    <li class="list-group-item">
+                      <i class="bi bi-fuel-pump-fill me-2 text-primary"></i
+                      >Bensin (± 9-12 km/l)
+                    </li>
+                  </ul>
+                  <a href="#booking" class="btn btn-primary mt-auto"
+                    >Pesan Sekarang</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="col" data-aos="fade-up" data-aos-delay="200">
+              <div class="card h-100 shadow-sm border-0">
+                <img
+                  src="mitshubishi-pajero3.webp"
+                  class="card-img-top"
+                  alt="Mitsubishi Pajero Sport"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fw-bold">Mitsubishi Pajero Sport</h5>
+                  <h6 class="card-subtitle mb-2 text-primary fw-semibold">
+                    Rp 1.200.000 / 12 Jam
+                  </h6>
+                  <p class="card-text small text-secondary">
+                    Over time 10%/jam. Harga belum termasuk BBM, parkir, tol,
+                    dan makan driver.
+                  </p>
+                  <ul class="list-group list-group-flush small my-3">
+                    <li class="list-group-item">
+                      <i class="bi bi-people-fill me-2 text-primary"></i>7
+                      Penumpang
+                    </li>
+                    <li class="list-group-item">
+                      <i class="bi bi-gear-wide-connected me-2 text-primary"></i
+                      >Automatic
+                    </li>
+                    <li class="list-group-item">
+                      <i class="bi bi-fuel-pump-fill me-2 text-primary"></i
+                      >Diesel (± 9-12 km/l)
+                    </li>
+                  </ul>
+                  <a href="#booking" class="btn btn-primary mt-auto"
+                    >Pesan Sekarang</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col" data-aos="fade-up" data-aos-delay="200">
+              <div class="card h-100 shadow-sm border-0">
+                <img
+                  src="xpander.webp"
+                  class="card-img-top"
+                  alt="Mitsubishi Pajero Sport"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fw-bold">Mitsubishi Xpander Cross</h5>
+                  <h6 class="card-subtitle mb-2 text-primary fw-semibold">
+                    Rp 1.000.000 / 12 Jam
+                  </h6>
+                  <p class="card-text small text-secondary">
+                    Over time 10%/jam. Harga belum termasuk BBM, parkir, tol,
+                    dan makan driver.
+                  </p>
+                  <ul class="list-group list-group-flush small my-3">
+                    <li class="list-group-item">
+                      <i class="bi bi-people-fill me-2 text-primary"></i>7
+                      Penumpang
+                    </li>
+                    <li class="list-group-item">
+                      <i class="bi bi-gear-wide-connected me-2 text-primary"></i
+                      >Automatic
+                    </li>
+                    <li class="list-group-item">
+                      <i class="bi bi-fuel-pump-fill me-2 text-primary"></i
+                      >Diesel (± 9-12 km/l)
+                    </li>
+                  </ul>
+                  <a href="#booking" class="btn btn-primary mt-auto"
+                    >Pesan Sekarang</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col" data-aos="fade-up" data-aos-delay="200">
+              <div class="card h-100 shadow-sm border-0">
+                <img
+                  src="honda-crv1.png"
+                  class="card-img-top"
+                  alt="Mitsubishi Pajero Sport"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fw-bold">Honda Crv Prestige</h5>
+                  <h6 class="card-subtitle mb-2 text-primary fw-semibold">
+                    Rp 1.000.000 / 12 Jam
+                  </h6>
+                  <p class="card-text small text-secondary">
+                    Over time 10%/jam. Harga belum termasuk BBM, parkir, tol,
+                    dan makan driver.
+                  </p>
+                  <ul class="list-group list-group-flush small my-3">
+                    <li class="list-group-item">
+                      <i class="bi bi-people-fill me-2 text-primary"></i>7
+                      Penumpang
+                    </li>
+                    <li class="list-group-item">
+                      <i class="bi bi-gear-wide-connected me-2 text-primary"></i
+                      >Automatic
+                    </li>
+                    <li class="list-group-item">
+                      <i class="bi bi-fuel-pump-fill me-2 text-primary"></i
+                      >Diesel (± 9-12 km/l)
+                    </li>
+                  </ul>
+                  <a href="#booking" class="btn btn-primary mt-auto"
+                    >Pesan Sekarang</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="col" data-aos="fade-up" data-aos-delay="200">
+              <div class="card h-100 shadow-sm border-0">
+                <img
+                  src="daihatsu-roxky.jpg"
+                  class="card-img-top"
+                  alt="Mitsubishi Pajero Sport"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fw-bold">Daihatsu Rocky</h5>
+                  <h6 class="card-subtitle mb-2 text-primary fw-semibold">
+                    Rp 600.000 / 12 Jam
+                  </h6>
+                  <p class="card-text small text-secondary">
+                    Over time 10%/jam. Harga belum termasuk BBM, parkir, tol,
+                    dan makan driver.
+                  </p>
+                  <ul class="list-group list-group-flush small my-3">
+                    <li class="list-group-item">
+                      <i class="bi bi-people-fill me-2 text-primary"></i>7
+                      Penumpang
+                    </li>
+                    <li class="list-group-item">
+                      <i class="bi bi-gear-wide-connected me-2 text-primary"></i
+                      >Automatic
+                    </li>
+                    <li class="list-group-item">
+                      <i class="bi bi-fuel-pump-fill me-2 text-primary"></i
+                      >Diesel (± 9-12 km/l)
+                    </li>
+                  </ul>
+                  <a href="#booking" class="btn btn-primary mt-auto"
+                    >Pesan Sekarang</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="col" data-aos="fade-up" data-aos-delay="300">
+              <div class="card h-100 shadow-sm border-0">
+                <img
+                  src="toyota-camry.png"
+                  class="card-img-top"
+                  alt="Toyota Camry"
+                />
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fw-bold">Toyota Camry</h5>
+                  <h6 class="card-subtitle mb-2 text-primary fw-semibold">
+                    Rp 1.800.000 / 12 Jam
+                  </h6>
+                  <p class="card-text small text-secondary">
+                    Over time 10%/jam. Harga belum termasuk BBM, parkir, tol,
+                    dan makan driver.
+                  </p>
+                  <ul class="list-group list-group-flush small my-3">
+                    <li class="list-group-item">
+                      <i class="bi bi-people-fill me-2 text-primary"></i>5
+                      Penumpang
+                    </li>
+                    <li class="list-group-item">
+                      <i class="bi bi-gear-wide-connected me-2 text-primary"></i
+                      >Automatic
+                    </li>
+                    <li class="list-group-item">
+                      <i class="bi bi-fuel-pump-fill me-2 text-primary"></i
+                      >Bensin (± 11-15 km/l)
+                    </li>
+                  </ul>
+                  <a href="#booking" class="btn btn-primary mt-auto"
+                    >Pesan Sekarang</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Keunggulan -->
+      <section id="keunggulan" class="py-5 bg-body">
+        <div class="container">
+          <div class="text-center mb-5" data-aos="fade-up">
+            <h2 class="fw-bold">Kenapa Memilih Kami?</h2>
+            <p class="text-secondary">
+              Kami memberikan lebih dari sekedar transportasi.
+            </p>
+          </div>
+          <div class="row text-center g-4">
+            <div class="col-md-4" data-aos="flip-left">
+              <i class="bi bi-shield-check display-3 mb-3 text-primary"></i>
+              <h4 class="fw-semibold">Aman & Terpercaya</h4>
+              <p class="text-secondary">
+                Semua driver kami telah melalui seleksi ketat dan berpengalaman
+                di bidangnya.
+              </p>
+            </div>
+            <div class="col-md-4" data-aos="flip-left" data-aos-delay="200">
+              <i class="bi bi-car-front-fill display-3 mb-3 text-primary"></i>
+              <h4 class="fw-semibold">Armada Terawat</h4>
+              <p class="text-secondary">
+                Kondisi mobil selalu prima dengan perawatan rutin untuk
+                kenyamanan dan keamanan Anda.
+              </p>
+            </div>
+            <div class="col-md-4" data-aos="flip-left" data-aos-delay="400">
+              <i class="bi bi-tag-fill display-3 mb-3 text-primary"></i>
+              <h4 class="fw-semibold">Harga Kompetitif</h4>
+              <p class="text-secondary">
+                Dapatkan kualitas layanan premium dengan harga terbaik yang
+                transparan tanpa biaya tersembunyi.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Booking -->
+      <section id="booking" class="py-5">
+        <div class="container">
+          <div class="text-center mb-5" data-aos="fade-up">
+            <h2 class="fw-bold">Formulir Pemesanan Cepat</h2>
+            <p class="text-secondary">
+              Isi formulir di bawah ini dan tim kami akan segera menghubungi
+              Anda.
+            </p>
+          </div>
+          <div class="row justify-content-center">
+            <div class="col-md-8" data-aos="zoom-in">
+              <div class="card border-0 shadow-sm p-4">
+                <form id="bookingForm" action="#" method="POST">
+                  <div class="mb-3">
+                    <label for="namaLengkap" class="form-label"
+                      >Nama Lengkap</label
+                    >
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="namaLengkap"
+                      required
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <label for="nomorWhatsapp" class="form-label"
+                      >Nomor WhatsApp</label
+                    >
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="nomorWhatsapp"
+                      placeholder="Contoh: 081234567890"
+                      required
+                    />
+                  </div>
+                  <div class="mb-3">
+                    <label for="pilihanMobil" class="form-label"
+                      >Pilihan Mobil</label
+                    >
+                    <select class="form-select" id="pilihanMobil" required>
+                      <option selected disabled value="">Pilih Mobil...</option>
+                      <option value="Fortuner">Toyota Fortuner</option>
+                      <option value="Pajero">Mitsubishi Pajero</option>
+                      <option value="Camry">Toyota Camry</option>
+                      <option value="Xpander">Mitsubishi Xpander</option>
+                      <option value="CRV">Honda CRV</option>
+                      <option value="Rocky">Daihatsu Rocky</option>
+                    </select>
+                  </div>
+                  <div class="row">
+                    <div class="col-md-6 mb-3">
+                      <label for="tanggalMulai" class="form-label"
+                        >Tanggal Mulai Sewa</label
+                      >
+                      <input
+                        type="date"
+                        class="form-control"
+                        id="tanggalMulai"
+                        required
+                      />
+                    </div>
+                    <div class="col-md-6 mb-3">
+                      <label for="jamJemput" class="form-label"
+                        >Jam Jemput</label
+                      >
+                      <input
+                        type="time"
+                        class="form-control"
+                        id="jamJemput"
+                        required
+                      />
+                    </div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="alamatJemput" class="form-label"
+                      >Alamat Penjemputan</label
+                    >
+                    <textarea
+                      class="form-control"
+                      id="alamatJemput"
+                      rows="3"
+                      placeholder="Tuliskan alamat lengkap penjemputan Anda"
+                    ></textarea>
+                  </div>
+                  <div class="text-center">
+                    <button type="submit" class="btn btn-primary btn-lg">
+                      Kirim Permintaan Sewa
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-4" data-aos="fade-up">
+      <div class="container text-center text-md-start">
+        <div class="row">
+          <div class="col-md-4 col-lg-4 mx-auto mb-4" data-aos="fade-right">
+            <h5 class="text-uppercase fw-bold text-white">🚗 SewainMobil</h5>
+            <hr class="mb-4 mt-2" style="width: 60px; height: 2px" />
+            <p class="text-white-50">
+              Layanan sewa mobil premium dengan driver profesional untuk wilayah
+              Jakarta, Bekasi, Tangerang, Depok, dan Bogor.
+            </p>
+          </div>
+          <div class="col-md-4 col-lg-3 mx-auto mb-4" data-aos="fade-up">
+            <h5 class="text-uppercase fw-bold text-white">Tautan Cepat</h5>
+            <hr class="mb-4 mt-2" style="width: 60px; height: 2px" />
+            <p>
+              <a href="#armada" class="text-white-50 text-decoration-none"
+                >Pilihan Armada</a
+              >
+            </p>
+            <p>
+              <a href="#keunggulan" class="text-white-50 text-decoration-none"
+                >Keunggulan</a
+              >
+            </p>
+            <p>
+              <a href="#booking" class="text-white-50 text-decoration-none"
+                >Sewa Sekarang</a
+              >
+            </p>
+          </div>
+          <div
+            class="col-md-4 col-lg-4 mx-auto mb-md-0 mb-4"
+            data-aos="fade-left"
+          >
+            <h5 class="text-uppercase fw-bold text-white">Kontak</h5>
+            <hr class="mb-4 mt-2" style="width: 60px; height: 2px" />
+            <p class="text-white-50">
+              <i class="bi bi-geo-alt-fill me-3"></i>Bekasi, Jawa Barat,
+              Indonesia
+            </p>
+            <p class="text-white-50">
+              <i class="bi bi-envelope-fill me-3"></i>kontak@sewainmobil.com
+            </p>
+            <p class="text-white-50">
+              <i class="bi bi-whatsapp me-3"></i>+62 812 3456 7890
+            </p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="text-center p-3 text-white-50"
+        style="background-color: rgba(0, 0, 0, 0.2)"
+      >
+        © 2025 Copyright:
+        <a class="text-white text-decoration-none fw-bold" href="#"
+          >SewainMobil.com</a
+        >
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Tambahan AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1000,
+        once: true,
+      });
+    </script>
+  </body>
+</html>
